@@ -13,8 +13,12 @@ The repository root **is** the website (static, self-contained HTML/CSS/JS + Vaz
 
 ## Deploy
 
-- **Cloudflare (primary):** static files are uploaded via the Workers Static Assets direct-upload API. Custom domain: `panir.lol`.
-- **GitHub Pages (fallback):** enable Pages with source `main / (root)` to publish at `https://panir-lol.github.io`.
+- **GitHub Pages (primary):** enabled on branch `main` (source: repository root), published at
+  <https://panir-lol.github.io/Panir-landing/> — every push to `main` redeploys automatically.
+- **Cloudflare Pages (mirror):** the same static files are direct-uploaded to the `panir`
+  Pages project (<https://panir-6zi.pages.dev>) on each release.
+- A `panir.lol` apex/custom-domain rollout is pending; the apex currently 308-redirects to
+  `app.panir.lol`, so the landing lives on the URLs above until that changes.
 
 ## Structure
 
