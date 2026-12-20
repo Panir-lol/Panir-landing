@@ -1,0 +1,17 @@
+{
+  "name": "پنیر | Panir.lol",
+  "short_name": "پنیر",
+  "description": "فضای گفتگوی گرم برای دوست‌ها، انجمن‌ها و تیم‌ها",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0f1117",
+  "theme_color": "#0f1117",
+  "icons": [
+    { "src": "assets/img/favicon-64.png", "sizes": "64x64", "type": "image/png" },
+    { "src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/img/logo.webp", "sizes": "512x512", "type": "image/webp", "purpose": "any" }
+  ]
+}
